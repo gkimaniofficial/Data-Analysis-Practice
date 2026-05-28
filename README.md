@@ -1,2 +1,10 @@
-# Data-Analysis-Practice
-My beginner data analysis projects using SQL and Power BI
+
+# Data Analysis Practice
+
+## Tools
+- SQL
+- Power BI
+- Excel
+
+## Goal
+This repository contains my beginner data analytics projects and practice exercises.
